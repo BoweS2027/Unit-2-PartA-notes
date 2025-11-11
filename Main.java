@@ -16,5 +16,43 @@ public class Main {
       else{
          System.out.println("flipped tails");
       }
+      //Multi-way selection
+      int age = 123;
+      boolean havePermit = true;
+      System.out.println("Hi, I am the road test person.");
+      if (age >= 16){
+         System.out.println("old enough");
+         if(havePermit){
+            System.out.println("you can drive");
+         }
+      }
+      else{
+         System.out.println("too young");
+      }
+      //combound bolean ewpressions
+      boolean cleanedRoom = true;
+      boolean didHomework = false;
+      //&& joins 2 expressions, requiring both of them to be true
+      if (cleanedRoom && didHomework){
+         System.out.println("go have fun");
+      }
+      //|| joins 2 expresions, requiring only one of them to be true
+      if (cleanedRoom || didHomework){
+         System.out.println("go have fun 2");
+      }
+      //! reverses the answer
+      if(!didHomework){
+         System.out.println("do your homework");
+      }
+      // important note about strings and other dat types
+      // use .equals() instead of == and it is case sensative
+      String course = "AP Comp Sci";
+      if (course.equals("AP Comp Sci")){
+         System.out.println("time to learn java");
+      }
+      if (course.equals("AP comp sci")){
+         System.out.println("java java");
+      }
+   
    }
 }
