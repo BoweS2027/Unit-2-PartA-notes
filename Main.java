@@ -53,6 +53,14 @@ public class Main {
       if (course.equals("AP comp sci")){
          System.out.println("java java");
       }
+      //counter controlled while loop
+      int count = 1;
+      // test condition
+      while(count<=5){
+         //loop until count gets to more than 5
+         System.out.println(count);
+         count++;
+      }
    
    }
 }
