@@ -61,6 +61,17 @@ public class Main {
          System.out.println(count);
          count++;
       }
+      //for loops repeate a sertaint number of times
+      //for(initialize; test; change)
+      for(int i=5; i<=27; i++){
+         System.out.println(i);
+      }
+      for(int i=10; i>0; i--){
+         System.out.println(i);
+         if (i==1){
+            System.out.println("blast off");
+         }
+      }
    
    }
 }
