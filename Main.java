@@ -72,6 +72,21 @@ public class Main {
             System.out.println("blast off");
          }
       }
+      //use loop to itterate each charicter
+      String name = "bowe";
+      int finalIndex = name.length() - 1;
+      System.out.println(finalIndex);
+      // build reversed string using loop
+      String reversed = "";
+      for (int i = finalIndex; i>=0; i--){
+         System.out.print(name.substring(i, i+1));
+         reversed += name.substring(i, i+1);
+      }
+      System.out.println();
+      System.out.println(reversed);
+      //While loops can handle tasks other than when you know
+
+      
    
    }
 }
